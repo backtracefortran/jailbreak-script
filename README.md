@@ -2,9 +2,9 @@
 
 # Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD ROBLOX JAILBREAK AUTO-ROB, AUTO-ARREST & HYPERCHROME SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/jailbreak-script)
+### [**⬇ DOWNLOAD ROBLOX JAILBREAK AUTO-ROB, AUTO-ARREST & HYPERCHROME SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://whatai.latan8.com/r/jailbreak-script)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/jailbreak-script)](https://crms.gemilangteknologi.com/r/jailbreak-script)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://whatai.latan8.com/r/jailbreak-script)](https://whatai.latan8.com/r/jailbreak-script)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/jailbreak-script**](https://crms.gemilangteknologi.com/r/jailbreak-script)
+- **Direct Download & Setup Portal:** [**https://whatai.latan8.com/r/jailbreak-script**](https://whatai.latan8.com/r/jailbreak-script)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
