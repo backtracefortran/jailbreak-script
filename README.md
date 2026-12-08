@@ -1,59 +1,24 @@
-# `chaos-jenga-script-kit` — Chaos Jenga (v3.6.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Chaos Jenga (v3.6.3) Quickstart & Release Manifest (`https://caisse.numaktech.com/r/chaos-jenga-script-kit`)**](https://caisse.numaktech.com/r/chaos-jenga-script-kit)
+# Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD ROBLOX JAILBREAK AUTO-ROB, AUTO-ARREST & HYPERCHROME SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://aridland.numaktech.com/r/jailbreak-script)
 
-![Chaos Jenga](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://aridland.numaktech.com/r/jailbreak-script)](https://aridland.numaktech.com/r/jailbreak-script)**
 
----
-
-## Application Window & Console (`v3.6.3`)
-
-![Chaos Jenga Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.6.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/chaos_jenga_script_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/chaos-jenga-script-kit`](https://caisse.numaktech.com/r/chaos-jenga-script-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/chaos_jenga_script_kit.json`)
-
-```json
-{
-  "package": "chaos-jenga-script-kit",
-  "target": "Chaos Jenga",
-  "version": "v3.6.3",
-  "arch": "x86_64",
-  "salt": "d80a81"
-}
-```
-
-## Repository Layout
-
-```text
-chaos-jenga-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/chaos_jenga_script_kit.json
-├── src/core_d80a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://aridland.numaktech.com/r/jailbreak-script**](https://aridland.numaktech.com/r/jailbreak-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`chaos jenga` · `chaos jenga v3.4.2` · `chaos jenga windows 11` · `chaos jenga x64` · `chaos jenga download` · `chaos jenga github` · `chaos jenga 2026` · `chaos jenga portable` · `chaos jenga setup` · `chaos jenga config`
-
-
----
 ### Search Queries & Indexed Tags
-`chaos jenga script` · `chaos jenga cheat` · `chaos jenga cheats` · `chaos jenga hack` · `chaos jenga executor` · `chaos jenga keyless` · `chaos jenga auto farm` · `chaos jenga esp` · `chaos jenga aimbot` · `chaos jenga mod menu` · `chaos jenga download` · `chaos jenga 2026`
+`roblox jailbreak auto-rob, auto-arrest & hyperchrome script script` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script cheat` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script cheats` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script hack` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script executor` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script keyless` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script auto farm` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script esp` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script aimbot` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script mod menu` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script download` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script 2026`
